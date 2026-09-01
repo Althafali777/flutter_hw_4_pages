@@ -1,4 +1,4 @@
-import 'package:convex_bottom_bar_renew/convex_bottom_bar_renew.dart';
+//import 'package:convex_bottom_bar_renew/convex_bottom_bar_renew.dart';
 import 'package:curved_labeled_navigation_bar/curved_navigation_bar.dart';
 import 'package:curved_labeled_navigation_bar/curved_navigation_bar_item.dart';
 import 'package:flutter/material.dart';
@@ -88,26 +88,27 @@ class _DashboardState extends State<Dashboard> {
       //     ),
       //   ],
       // ),
-      bottomNavigationBar: ConvexAppBar(
-        backgroundColor: Colors.blueAccent,
-        activeColor: Colors.white,
-        color: Colors.black26,
-        style: TabStyle.react,
-        onTap: (index) {
-          setState(() {
-            current_index=index;
-          });
-        },
-        items: [
-          TabItem(icon:Icons.wechat_outlined,title: "Chat"),
-          TabItem(icon:Icons.update,title: "Updates"),
-          TabItem(icon:Icons.people_alt_outlined,title: "Communities"),
-          TabItem(icon:Icons.call_rounded,title: "Calls"),
-          TabItem(icon:Icons.person,title: "You"),
 
-
-        ],
-      ),
+      // bottomNavigationBar: ConvexAppBar(
+      //   backgroundColor: Colors.blueAccent,
+      //   activeColor: Colors.white,
+      //   color: Colors.black26,
+      //   style: TabStyle.react,
+      //   onTap: (index) {
+      //     setState(() {
+      //       current_index=index;
+      //     });
+      //   },
+      //   items: [
+      //     TabItem(icon:Icons.wechat_outlined,title: "Chat"),
+      //     TabItem(icon:Icons.update,title: "Updates"),
+      //     TabItem(icon:Icons.people_alt_outlined,title: "Communities"),
+      //     TabItem(icon:Icons.call_rounded,title: "Calls"),
+      //     TabItem(icon:Icons.person,title: "You"),
+      //
+      //
+      //   ],
+      // ),
     );
   }
 }

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_hw_4_pages/views/dashboard.dart';
+import 'package:flutter_hw_4_pages/views/onboarding.dart';
 import 'package:flutter_hw_4_pages/views/splash.dart';
 
 void main() {
@@ -33,7 +33,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:Dashboard(),
+      home:Onboarding(),
     );
   }
 }
